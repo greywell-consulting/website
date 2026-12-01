@@ -147,9 +147,6 @@ section { padding: var(--section) 0; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
 .site-footer a { color: var(--on-deep); }
 
-/* Placeholder marker — remove the class once real copy is in */
-.tbc { background: #FFF3C4; color: #5C4A00; padding: 0 0.2em; border-radius: 2px; }
-.contact .tbc, .site-footer .tbc { background: #4A4220; color: #FFE58A; }
 
 @media (max-width: 40rem) {
   nav ul { gap: 1rem; }
